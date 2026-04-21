@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Зд 2. Особливості роботи з шаблонними класами. Розробка шаблонних класів з декількома аргументами", "Зд 2. Особливості роботи з шаблонними класами. Розробка шаблонних класів з декількома аргументами.csproj", "{B3A6A75A-C5D1-874B-59D9-969C1FC6D5E2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B3A6A75A-C5D1-874B-59D9-969C1FC6D5E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3A6A75A-C5D1-874B-59D9-969C1FC6D5E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3A6A75A-C5D1-874B-59D9-969C1FC6D5E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3A6A75A-C5D1-874B-59D9-969C1FC6D5E2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77CBE313-7BF8-49E1-9F34-2C3FF85DC238}
+	EndGlobalSection
+EndGlobal
